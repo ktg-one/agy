@@ -1,0 +1,34 @@
+# Starter Harness Configuration
+
+# This configuration file sets up the core behaviour of the Straw Hat
+# Prompt harness. Adjust the values to suit your environment and
+# objectives. Do not remove keys; instead, fill in the placeholders.
+
+# Runtime environment selection. Supported values: `python`, `bash`,
+# `ps1`. Use whichever shell or interpreter you plan to run the harness
+# with. If unspecified, the default runtime is assumed to be Python.
+environment: "<runtime: python|bash|ps1>"
+
+# Harness goals. These flags activate various subsystems.
+goals:
+  autonomous_coding: true         # Enables agents to write code autonomously
+  model_coherence: true           # Keeps tasks aligned with project objectives
+  adhd_treatment: true            # Activates ADHD‑aware workflow constraints
+
+# Memory settings. Fill in your AgentMemory service URL or disable
+# injection if not using memory recall. See README for more details.
+memory:
+  inject_context: true            # Inject recalled memory into prompts
+  url: "http://<your-tailscale-node>:8081"  # Replace with actual AgentMemory URL
+
+# Execution constraints. These mirror ADHD research findings.
+execution:
+  max_active_lanes: 4             # Maximum concurrent workstreams
+  atomic_task: true               # Enforce one atomic task per agent run
+  caveman_output: true            # Default to concise, low‑filler output
+
+# Paths to important documents. Modify if you relocate files.
+paths:
+  quickstart: "docs/QUICKSTART.md"
+  memory_instructions: "prompts/memory_instructions.md"
+  base_prompt: "prompts/base_prompt.txt"

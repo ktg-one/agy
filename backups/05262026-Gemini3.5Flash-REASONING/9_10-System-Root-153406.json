@@ -1,0 +1,77 @@
+{
+  "mem:memories": {
+    "mem_mpkvam09_568d2ce82c3d": {
+      "id": "mem_mpkvam09_568d2ce82c3d",
+      "type": "fact",
+      "title": "AGENTMEMORY_SMOKE_TEST_2026-05-25: Kevin installed agentmemory plugin v0.9.21 vi",
+      "content": "AGENTMEMORY_SMOKE_TEST_2026-05-25: Kevin installed agentmemory plugin v0.9.21 via `claude plugin marketplace add` (HTTPS, not SSH due to known_hosts) + `claude plugin install agentmemory`. Server already running at :3111, viewer at :3113. Skills count is 8 (not 4 as docs claimed). MCP tools auto-wire via plugin .mcp.json.",
+      "concepts": [
+        "agentmemory",
+        "plugin-install",
+        "smoke-test",
+        "claude-code-cli"
+      ],
+      "files": [],
+      "createdAt": "2026-05-25T07:10:55.210Z",
+      "updatedAt": "2026-05-25T07:10:55.210Z",
+      "strength": 7,
+      "version": 1,
+      "isLatest": true,
+      "sessionIds": []
+    },
+    "mem_manual_1779780085_36788": {
+      "id": "mem_manual_1779780085_36788",
+      "type": "fact",
+      "title": "Conductor Task Sign-Out: Fix Update node credential in ",
+      "content": "Agent Antigravity-v3 signed out of task: 'Fix Update node credential in n8n UI for Kismet' at 2026-05-26 15:21. Status: COMPLETE.",
+      "concepts": [
+        "task-signout",
+        "kanban",
+        "complete",
+        "fix-update-node"
+      ],
+      "files": [],
+      "createdAt": "2026-05-26T15:21:25.761971Z",
+      "updatedAt": "2026-05-26T15:21:25.761975Z",
+      "strength": 7,
+      "version": 1,
+      "isLatest": true,
+      "sessionIds": []
+    },
+    "mem_manual_1779780092_30976": {
+      "id": "mem_manual_1779780092_30976",
+      "type": "fact",
+      "title": "Conductor Task Sign-In: Google Workspace CLI \u2014 Phase 1",
+      "content": "Agent Antigravity-v3 signed in to task: 'Google Workspace CLI \u2014 Phase 1: Install & Auth' at 2026-05-26 15:21. Workspace context active.",
+      "concepts": [
+        "task-signin",
+        "kanban",
+        "google-workspac"
+      ],
+      "files": [],
+      "createdAt": "2026-05-26T15:21:32.279377Z",
+      "updatedAt": "2026-05-26T15:21:32.279388Z",
+      "strength": 7,
+      "version": 1,
+      "isLatest": true,
+      "sessionIds": []
+    },
+    "mem_manual_1779780839_37816": {
+      "id": "mem_manual_1779780839_37816",
+      "type": "fact",
+      "title": "Spawned Self: kismet-finance",
+      "content": "Spanned specialized domain container 'Self' for: kismet-finance. Anchors and tags active.",
+      "concepts": [
+        "spawn-self",
+        "kismet-finance"
+      ],
+      "files": [],
+      "createdAt": "2026-05-26T15:33:59.179468Z",
+      "updatedAt": "2026-05-26T15:33:59.179476Z",
+      "strength": 7,
+      "version": 1,
+      "isLatest": true,
+      "sessionIds": []
+    }
+  }
+}
